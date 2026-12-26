@@ -26,3 +26,29 @@ hot_and_high_rpm_engines = df[(df["temperature"] > 90) & (df["rpm"] > 800)]
 # print(bmw_engines)
 # print(hot_and_high_rpm_engines)
 
+# print(df.isna())
+
+# print(df.isna().sum())
+# df_clean = df.dropna()
+# print(df_clean)
+
+df_engines = pd.read_csv("engines.csv")
+
+# print(df_engines)
+# print(df_engines.describe())
+
+data = {
+    "time": [1, 2, 3, 4, 5],
+    "depth": [10, 12, 15, 20, 25],
+    "temperature": [18.5, 18.7, 19.1, 19.5, 21.0],
+    "speed": [1.2, 1.3, 1.4, 1.5, 1.7]
+}
+
+df_sensors = pd.DataFrame(data)
+df_sensors.to_csv("sensors.csv", index=False)
+# print(df_sensors.head(5))
+# print(df_sensors["temperature"].mean())
+# print(df_sensors["depth"].max())
+# print(df_sensors["speed"].min())
+# print(df_sensors[df_sensors["temperature"] > 19.0])
+

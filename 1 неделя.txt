@@ -1,0 +1,329 @@
+Понял. Тогда оставляем всю большую карту как общий план, а **подробно расписываем только первую неделю**. Каждый день — конкретные ссылки, темы, задания и ожидаемый результат. Остальные недели будем детализировать отдельно, когда дойдём до них.
+
+# **Первая неделя — Python и работа с данными**
+
+
+
+7 учебных дней
+
+&#x20;1,5–2 часа в день
+
+
+
+## **День 1. Настройка среды и Python**
+
+[Python basic](https://images.openai.com/static-rsc-4/txOGis2UjXfANoArzhL2zHWq4in1BbYAsrG-NyX4zw3y-2wbkndo3N1mpO1KsyZH1T-o-Ri2jC6A1U0m5d_IBU1pnHo4kve21grsKhQWxxmbcXLZPgHjKHASnrTo_pQRgmqf49XNlz2L-ZVVRX6ku8NH_MutJeUXPHBHwYmRAOg?purpose=inline)
+
+**Цель:** подготовить компьютер к разработке и написать первую программу.
+
+Материалы:
+
+- [Установка и настройка Python в VS Code](https://code.visualstudio.com/docs/python/python-tutorial?utm_source=chatgpt.com)
+- [Python: основы языка](https://docs.python.org/3/tutorial/?utm_source=chatgpt.com)
+
+**Изучить:**
+
+- переменные и типы данных;
+- `int`, `float`, `str`;
+- `input()` и `print()`;
+- арифметические операции;
+- условия `if`, `else`.
+
+**Практика:**
+
+Создай папку `AI_Learning`, внутри файл `main.py`.
+
+Напиши программу, которая:
+
+1. Запрашивает имя пользователя.
+2. Запрашивает три числа.
+3. Вычисляет среднее значение.
+4. Определяет, какое число самое большое.
+5. Выводит результаты.
+
+**Результат дня:** программа запускается без ошибок.
+
+## **День 2. NumPy — массивы**
+
+[30+ NumPy Interview Questions and Answers for Data Analysts](https://images.openai.com/static-rsc-4/NwzaL2QMQo7YBAj22WeT00bH897WiH9XtUzO2N8oTbp1SvZgvOZf1I8dwFsLB2ONpG8zrKPRjcC1hrJDxZs7-QLjU0RolTfdeByT2oGMbo364lzmC5HWNiWBEYM6VlTxToqZLSxNVEp-YO4AT5MouN-aA5tJzvxOeUrCZfoJ1Qk?purpose=inline)
+
+**Цель:** научиться работать с числовыми массивами — основой обработки данных в ML.
+
+Материал: [NumPy — Absolute Beginners](https://numpy.org/doc/stable/user/absolute_beginners.html?utm_source=chatgpt.com)
+
+**Изучить:**
+
+- `import numpy as np`;
+- `np.array()`;
+- `np.zeros()` и `np.ones()`;
+- `shape`, `ndim`, `dtype`;
+- индексацию и срезы.
+
+**Практика:**
+
+Создай файл `numpy_basics.py`.
+
+```python
+import numpy as np
+
+a = np.array([10, 20, 30, 40, 50])
+
+b = np.array([
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+])
+
+print(a)
+print(b)
+```
+
+Дальше самостоятельно:
+
+1. Выведи третий элемент массива `a`.
+2. Выведи вторую строку матрицы `b`.
+3. Выведи последний столбец `b`.
+4. Создай матрицу 5×5 из нулей.
+5. Замени центральный элемент на единицу.
+6. Выведи размерность и форму каждой матрицы.
+
+**Результат дня:** ты умеешь создавать массивы и извлекать из них данные.
+
+## **День 3. NumPy — математические операции**
+
+[C : Multiplication of two Matrices using recursion](https://images.openai.com/static-rsc-4/d7RDcAEq3oFnZ5IyLJf1Gfz-54LNKx6dJ3dhfb4zwOpp8YWeUo5tAesBlyEsDSy49UDM4IjjEdozaaWz2VjFASHlcVtnEhHLK-FlObUoh9-9yGLRPcJ32h0xmN6BGKYAhmtQm1KUadaC8RproD1bbqcyCTtSmk0MJegq9jZGZ2M?purpose=inline)
+
+**Цель:** понять математические операции, которые используются внутри нейросетей.
+
+Материал: [NumPy — Quickstart](https://numpy.org/doc/stable/user/quickstart.html?utm_source=chatgpt.com)
+
+**Изучить:**
+
+- сложение и вычитание;
+- умножение на число;
+- поэлементное умножение;
+- матричное умножение;
+- транспонирование;
+- `mean()`, `sum()`, `max()`, `min()`.
+
+**Практика:**
+
+```python
+import numpy as np
+
+A = np.array([
+    [1, 2],
+    [3, 4]
+])
+
+B = np.array([
+    [5, 6],
+    [7, 8]
+])
+
+print(A + B)
+print(A * B)
+print(A @ B)
+print(A.T)
+```
+
+Задания:
+
+1. Рассчитай сумму матриц.
+2. Рассчитай поэлементное произведение.
+3. Рассчитай матричное произведение.
+4. Транспонируй матрицу.
+5. Найди среднее значение элементов.
+6. Найди сумму каждой строки.
+
+**Особенно важно:** разберись, почему `A * B` и `A @ B` дают разные результаты.
+
+**Результат дня:** понимание базовых матричных вычислений.
+
+## **День 4. Pandas — таблицы и данные**
+
+[Não mostra a mesma tabela | Python Pandas: tratando e analisando dados | Solucionado](https://images.openai.com/static-rsc-4/6E6u4ntQgafaD-QlAJ9uFVTRqTlZx-F0MZ2rmUeQZLJzN0eFzXJspv3cJbjfd931Nabjg5S4xSAkrUKXL3O7j5g7OaXI6iLkfIJ-BhM8uARho3wSq-OFilzXwQu5HgemjJ-Aw1tOBF043Xc06k4fgDM9uSsqbCvWs6sLH4noWH8?purpose=inline)
+
+**Цель:** научиться загружать, фильтровать и анализировать данные.
+
+Материал: [Pandas — Getting Started](https://pandas.pydata.org/docs/getting_started/?utm_source=chatgpt.com)
+
+**Изучить:**
+
+- `DataFrame`;
+- `read_csv()`;
+- `head()`;
+- `describe()`;
+- выбор столбцов;
+- фильтрацию;
+- пропущенные значения.
+
+**Практика:**
+
+Создай файл `sensors.py`.
+
+```python
+import pandas as pd
+
+data = {
+    "time": [1, 2, 3, 4, 5],
+    "depth": [10, 12, 15, 20, 25],
+    "temperature": [18.5, 18.7, 19.1, 19.5, 21.0],
+    "speed": [1.2, 1.3, 1.4, 1.5, 1.7]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+```
+
+Задания:
+
+1. Вывести первые пять строк.
+2. Найти среднюю температуру.
+3. Найти максимальную глубину.
+4. Найти минимальную скорость.
+5. Вывести строки, где температура выше 19 градусов.
+6. Сохранить таблицу в `sensors.csv`.
+
+**Результат дня:** первая обработанная таблица с показаниями датчиков.
+
+## **День 5. Matplotlib — графики**
+
+[The 2D & 3D live graph monitoring system for Wireless Vibration Sensor using Python | by Varul Jain | Medium](https://images.openai.com/static-rsc-4/naa8DzrURUNBmVieDm3XIj5O2paQyUHzjaqog52vB6vsS9DzXYcESWgUkHSQqZB2tlE1YTeSvFPScBqBFwdsvk55rnJQ8D9v_QGOsO4eXfBFPBeMYGdwd_x5epcXW7NejzddZfnIloy8b5YnLmA6W0nwdu_TbdXUEG6Mm0HgmS8?purpose=inline)
+
+**Цель:** научиться визуализировать данные.
+
+Материал: [Matplotlib — Quick Start](https://matplotlib.org/stable/users/explain/quick_start.html?utm_source=chatgpt.com)
+
+**Изучить:**
+
+- `plt.plot()`;
+- `plt.scatter()`;
+- `plt.xlabel()`;
+- `plt.ylabel()`;
+- `plt.title()`;
+- `plt.legend()`;
+- `plt.savefig()`.
+
+**Практика:**
+
+Используй таблицу `sensors.csv` со вчерашнего дня.
+
+Построй три графика:
+
+1. Температура от времени.
+2. Глубина от времени.
+3. Скорость от времени.
+
+Добавь:
+
+- название каждого графика;
+- подписи осей;
+- сетку;
+- сохранение в PNG.
+
+**Результат дня:** три графика с показаниями датчиков.
+
+## **День 6. Первое машинное обучение**
+
+[Linear Regression — Mathematical intuition and Python implementation | by Rohan Paris | Medium](https://images.openai.com/static-rsc-4/uv6jnf5OwXI_imbMEDsjJz45D5z2sJaRRTPyFkHLAxaQQg5r3wXEEHvFivja1_aClpGr0VDLCXqT__zIPshc5OGHXEEtu1ypR3q8D1aBOjrJ5o-3WNKyu217cVJTCTVZBbxVVVl8W8TzPawkdjcsKPT5HOVVmpFfOiPH-G3-LLI?purpose=inline)
+
+**Цель:** обучить первую модель машинного обучения.
+
+Материал: [Scikit-learn — Getting Started](https://scikit-learn.org/stable/getting_started.html?utm_source=chatgpt.com)
+
+**Изучить:**
+
+- признаки `features`;
+- целевая переменная `target`;
+- `train_test_split`;
+- `LinearRegression`;
+- `fit()` и `predict()`;
+- `mean_squared_error`.
+
+**Практика:**
+
+Создай файл `first_model.py`.
+
+Используй данные из таблицы датчиков.
+
+Задача: предсказать температуру по глубине.
+
+1. Загрузить таблицу.
+2. Выделить глубину как входной признак.
+3. Выделить температуру как целевое значение.
+4. Обучить линейную регрессию.
+5. Предсказать температуру на глубине 30 метров.
+6. Вывести коэффициенты модели.
+7. Построить график с исходными данными и линией предсказания.
+
+**Результат дня:** первая обученная ML-модель, которая делает прогноз на новых данных.
+
+## **День 7. Сборка проекта и GitHub**
+
+[How to upload a project to GitHub from VS Code?](https://images.openai.com/static-rsc-4/GL6Sv57bK401A2NRqtbOtQISL4dtF6byd-BTBMEQGEK_7DoGZFh-5kqHeWiAqE-09bkL2CEu_1Q_othgaoBfFgYqNimg9GvnBJ-spyiTo623RjEMEXcn4v22o-ogLO_qvSEhPrqDX22WHIPW-3MhjYBgo3SBv0D5bJAAvVtwXLc?purpose=inline)
+
+**Цель:** собрать результаты в один законченный проект.
+
+Материалы:
+
+- [GitHub — Hello World](https://docs.github.com/en/get-started/start-your-journey/hello-world?utm_source=chatgpt.com)
+- [MIT Missing Semester — Version Control](https://missing.csail.mit.edu/2026/version-control/?utm_source=chatgpt.com)
+
+**Практика:**
+
+Собери структуру:
+
+```plaintext
+AI_Learning/
+│
+├── main.py
+├── numpy_basics.py
+├── sensors.py
+├── first_model.py
+├── sensors.csv
+│
+├── graphs/
+│   ├── temperature.png
+│   ├── depth.png
+│   └── speed.png
+│
+└── README.md
+```
+
+Задания:
+
+1. Проверить запуск каждого файла.
+2. Убедиться, что графики сохраняются.
+3. Описать назначение проекта в README.
+4. Объяснить, как обучается твоя модель.
+5. Создать GitHub-репозиторий и загрузить проект.
+
+**Результат дня:** первый законченный проект в портфолио.
+
+# **Контрольный результат первой недели**
+
+К концу недели ты должен уметь:
+
+**Твой прогресс**
+
+# **0/7**
+
+Написать простую программу на Python.
+
+Создавать и изменять массивы NumPy.
+
+Выполнять матричные операции.
+
+Обрабатывать таблицы через Pandas.
+
+Строить графики через Matplotlib.
+
+Обучать простую модель линейной регрессии.
+
+Загружать проект на GitHub.
+
+**Важно:** не переходи к следующему дню, если предыдущий пока непонятен. Лучше разобраться в матричном умножении, чем просто скопировать код и двигаться дальше.
+
+Когда начнёшь, присылай мне выполненное задание первого дня. Я буду проверять его как наставник: правильность кода, понимание и качество решения.
